@@ -14,7 +14,7 @@ WiFi File Sender turns your phone into a small file server on your local network
 - Move, rename, delete and create folders, including moving between internal storage and the memory card, with duplicate handling (replace, rename, merge)
 - Browse ZIP archives like regular folders
 - History of transfers
-- Dark and light theme, Polish and English interface
+- Dark and light theme, English and Polish interface
 - Home screen widget, status notification and hotspot support
 - Works entirely on your local network: no internet connection, no account, no data sent anywhere
 
@@ -26,18 +26,19 @@ WiFi File Sender turns your phone into a small file server on your local network
 ## Installation
 1. Download the latest APK from the [Releases](../../releases/latest) page.
 2. Open it on the phone and allow installation from this source when asked. Android or Google Play Protect may show a warning because the app is not installed from Google Play.
-3. On first launch grant the requested permissions (see below). On Android 10 and older, if the phone has a memory card, you will also be asked to choose a folder on it where the app may write.
+3. On first launch grant the requested permissions (see below).
 
 ## Usage
 1. Connect the phone to WiFi (the same network as the computer) or turn on its hotspot.
-2. Open the app and tap **Start**.
+2. Open the app and tap **Start server**.
 3. The app shows an address like `http://192.168.1.20:8080`. Enter it in the browser on the computer.
-4. To stop the server, tap **Stop** (or use the widget). The default port 8080 can be changed in the app settings.
+4. To stop the server, tap **Stop server** (or use the widget). The default port 8080 can be changed in the app settings.
 
 #### Permissions
-- **All files access:** needed to browse and manage the files on the phone.
-- **Notifications and foreground service:** keep the server running in the background and show its status.
-- **Network access:** used only to run the server on your local network; the app does not connect to the internet.
+- All files access: needed to browse and manage the files on the phone.
+- Notifications and foreground service: keep the server running in the background and show its status.
+- Memory card: on Android 10 and older, if the phone has a memory card, you will be asked to choose a folder to write (the entire card is possible).
+- Network access: used only to run the server on your local network; the app does not connect to the internet.
 
 #### Security notice
 The server uses plain HTTP and has no password. While it is running, **anyone on the same network can access the phone's files**. Use it only on networks you trust (for example your home WiFi or your own hotspot) and stop the server when you do not need it.
