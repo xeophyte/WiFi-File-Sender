@@ -36,7 +36,7 @@ WiFi File Sender turns your phone into a small file server on your local network
 3. The app shows an address like `http://192.168.1.20:8080`. Enter it in the browser on the computer.
 4. To stop the server, tap **Stop server** (or use the widget). The default port 8080 can be changed in the app settings.
 
-#### Privacy
+#### Privacy and security
 The app collects no personal data and sends nothing over the internet. See [PRIVACY.md](PRIVACY.md).
 
 #### Feedback
