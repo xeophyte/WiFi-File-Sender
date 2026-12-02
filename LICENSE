@@ -6,13 +6,13 @@ The source code of WiFi File Sender (the "App") is not published and is not lice
 
 1. Permission to use. You may install and use the unmodified App free of charge, on any number of your own devices, for any lawful purpose, personal or commercial.
 
-2. Restrictions. Except where applicable law expressly permits it despite this restriction, you may not: (a) modify, decompile, disassemble or reverse engineer the App; (b) sell, rent, sublicense or otherwise commercially distribute the App or any modified version of it; (c) remove or alter any copyright, license or attribution notices.
+2. Restrictions. You may not modify the App or distribute modified versions of it, sell or rent the App, or remove any copyright, license or attribution notices.
 
-3. Redistribution. You may share the unmodified APK file only together with this license and without charge. Distribution through app stores or other download sites requires prior written permission of the copyright holder.
+3. Redistribution. You may redistribute the unmodified APK file, including through app stores and other download sites, free of charge, provided that you keep the author's name and a link to this repository.
 
 4. Third-party components. The App includes third-party software and fonts that are licensed under their own terms, which are listed in THIRD-PARTY-NOTICES.md and are also available inside the App (Info window). Nothing in this license limits your rights under those licenses.
 
-5. No warranty. THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. The App can read, copy, move, rename and delete files on your device and memory card at your request, and it makes them available to other devices in your local network while the server is running. You use it at your own risk and should keep backups of important data.
+5. No warranty. THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. The App can read, copy, create, write, move, rename and delete files and folders on your device and memory card at your request, and it makes them available to other devices in your local network while the server is running. You use it at your own risk and should keep backups of important data.
 
 6. Limitation of liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES (INCLUDING LOSS OF DATA) OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE APP OR ITS USE.
 
