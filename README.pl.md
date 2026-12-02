@@ -35,10 +35,9 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 4. Aby zatrzymać serwer, naciśnij **Wyłącz serwer** (lub użyj widgetu). Domyślny port 8080 można zmienić w ustawieniach aplikacji.
 
 #### Uprawnienia
-- Dostęp do wszystkich plików: potrzebny do przeglądania i zarządzania plikami na telefonie.
-- Powiadomienia i usługa pierwszoplanowa: utrzymują serwer w tle i pokazują jego status.
-- Karta pamięci: na Androidzie 10 i starszym, jeśli telefon ma kartę pamięci, zostaniesz poproszony o wybranie folderu do zapisu (możliwa cała karta).
-- Dostęp do sieci: używany wyłącznie do uruchomienia serwera w Twojej sieci lokalnej; aplikacja nie łączy się z internetem.
+- **Dostęp do wszystkich plików:** potrzebny do przeglądania i zarządzania plikami na telefonie.
+- **Powiadomienia i usługa pierwszoplanowa:** utrzymują serwer w tle i pokazują jego status.
+- **Karta pamięci:** na Androidzie 10 i starszym, w telefonie z kartą pamięci potrzebne jest wybranie folderu do zapisu (możliwa cała karta).
 
 #### Uwaga dotycząca bezpieczeństwa
 Serwer używa zwykłego HTTP i nie ma hasła. Gdy działa, **każdy w tej samej sieci może uzyskać dostęp do plików telefonu**. Używaj go tylko w zaufanych sieciach (np. domowe WiFi lub własny hotspot) i zatrzymuj serwer, gdy nie jest potrzebny.
