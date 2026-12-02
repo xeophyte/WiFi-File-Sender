@@ -16,7 +16,7 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 - Przenoszenie, zmiana nazwy, usuwanie i tworzenie folderów, także między pamięcią wewnętrzną a kartą pamięci, z obsługą duplikatów (zastąp, zmień nazwę, scal)
 - Przeglądanie archiwów ZIP jak zwykłych folderów
 - Historia transferów
-- Ciemny i jasny motyw, interfejs po polsku i angielsku
+- Ciemny i jasny motyw, język polski i angielski
 - Widget na ekranie głównym, powiadomienie ze statusem i obsługa hotspotu
 - Działa wyłącznie w sieci lokalnej: bez internetu, bez konta, bez wysyłania danych gdziekolwiek
 
