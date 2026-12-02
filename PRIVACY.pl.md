@@ -1,0 +1,43 @@
+# Polityka prywatności
+
+[English](PRIVACY.md) | **Polski**
+
+Ostatnia aktualizacja: 2 grudnia 2026
+
+Niniejsza polityka dotyczy aplikacji na Androida **WiFi File Sender** (identyfikator aplikacji `xeo.app.wififilesender`).
+
+## W skrócie
+
+Aplikacja nie zbiera, nie zapisuje na żadnym serwerze, nie udostępnia i nie sprzedaje danych osobowych. Nie zawiera reklam, analityki, śledzenia ani raportowania awarii i nie wymaga konta. Nie łączy się z internetem.
+
+## Jak działa aplikacja
+
+Gdy serwer działa, aplikacja nasłuchuje na porcie telefonu (domyślnie 8080) w Twojej sieci lokalnej. Przeglądarka na urządzeniu w tej samej sieci może wtedy przeglądać pliki telefonu i je przesyłać. Pliki są przesyłane bezpośrednio między telefonem a tą przeglądarką. Nic nie przechodzi przez żaden serwer autora ani kogokolwiek innego.
+
+## Dane przechowywane na telefonie
+
+Aplikacja zapisuje poniższe dane wyłącznie we własnej prywatnej pamięci na telefonie (niedostępnej dla innych aplikacji i usuwanej po odinstalowaniu aplikacji):
+
+- ustawienia aplikacji i interfejsu (język, motyw, widok i sortowanie dla folderów, wybrany port itp.),
+- zakładki,
+- historię ostatnich transferów i operacji (nazwy i lokalizacje plików i folderów).
+
+Dane te nie są nigdzie wysyłane. Automatyczna kopia zapasowa danych aplikacji (np. na konto Google) jest wyłączona.
+
+## Uprawnienia
+
+- **Dostęp do wszystkich plików:** do przeglądania i zarządzania plikami na telefonie i karcie pamięci na Twoje polecenie.
+- **Powiadomienia i usługa pierwszoplanowa:** do utrzymywania serwera w tle i pokazywania jego statusu.
+- **Dostęp do sieci:** wyłącznie do uruchomienia serwera w sieci lokalnej; aplikacja nie używa go do łączenia się z internetem.
+
+## Uwaga dotycząca bezpieczeństwa
+
+Serwer używa zwykłego HTTP i nie ma hasła. Gdy działa, każdy, kto ma dostęp do telefonu w tej samej sieci, może uzyskać dostęp do jego plików. Używaj aplikacji tylko w zaufanych sieciach i zatrzymuj serwer, gdy nie jest potrzebny.
+
+## Podmioty trzecie i dzieci
+
+Aplikacja nie korzysta z żadnych usług podmiotów trzecich. Nie jest skierowana do dzieci i nie zbiera danych o nikim.
+
+## Zmiany i kontakt
+
+W razie zmiany polityki nowa wersja zostanie opublikowana w tym repozytorium z nową datą. Pytania: otwórz [zgłoszenie (issue)](../../issues).
