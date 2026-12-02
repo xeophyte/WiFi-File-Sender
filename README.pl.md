@@ -36,7 +36,7 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 3. Aplikacja pokaże adres w rodzaju `http://192.168.1.20:8080`. Wpisz go w przeglądarce na komputerze.
 4. Aby zatrzymać serwer, naciśnij **Wyłącz serwer** (lub użyj widgetu). Domyślny port 8080 można zmienić w ustawieniach aplikacji.
 
-#### Prywatność
+#### Prywatność i bezpieczeństwo
 Aplikacja nie zbiera danych osobowych i niczego nie wysyła przez internet. Zobacz [PRIVACY.pl.md](PRIVACY.pl.md).
 
 #### Zgłoszenia
