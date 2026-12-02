@@ -26,18 +26,19 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 ## Instalacja
 1. Pobierz najnowszy plik APK ze strony [Releases](../../releases/latest).
 2. Otwórz go na telefonie i zezwól na instalację z tego źródła, gdy system o to zapyta. Android lub Google Play Protect mogą pokazać ostrzeżenie, bo aplikacja nie jest instalowana z Google Play.
-3. Przy pierwszym uruchomieniu nadaj wymagane uprawnienia (patrz niżej). Na Androidzie 10 i starszym, jeśli telefon ma kartę pamięci, zostaniesz poproszony także o wybranie folderu na niej, w którym aplikacja może zapisywać.
+3. Przy pierwszym uruchomieniu nadaj wymagane uprawnienia (patrz niżej).
 
 ## Użycie
 1. Połącz telefon z WiFi (tą samą siecią co komputer) lub włącz jego hotspot.
-2. Otwórz aplikację i naciśnij **Start**.
+2. Otwórz aplikację i naciśnij **Włącz serwer**.
 3. Aplikacja pokaże adres w rodzaju `http://192.168.1.20:8080`. Wpisz go w przeglądarce na komputerze.
-4. Aby zatrzymać serwer, naciśnij **Stop** (lub użyj widgetu). Domyślny port 8080 można zmienić w ustawieniach aplikacji.
+4. Aby zatrzymać serwer, naciśnij **Wyłącz serwer** (lub użyj widgetu). Domyślny port 8080 można zmienić w ustawieniach aplikacji.
 
 #### Uprawnienia
-- **Dostęp do wszystkich plików:** potrzebny do przeglądania i zarządzania plikami na telefonie.
-- **Powiadomienia i usługa pierwszoplanowa:** utrzymują serwer w tle i pokazują jego status.
-- **Dostęp do sieci:** używany wyłącznie do uruchomienia serwera w Twojej sieci lokalnej; aplikacja nie łączy się z internetem.
+- Dostęp do wszystkich plików: potrzebny do przeglądania i zarządzania plikami na telefonie.
+- Powiadomienia i usługa pierwszoplanowa: utrzymują serwer w tle i pokazują jego status.
+- Karta pamięci: na Androidzie 10 i starszym, jeśli telefon ma kartę pamięci, zostaniesz poproszony o wybranie folderu do zapisu (możliwa cała karta).
+- Dostęp do sieci: używany wyłącznie do uruchomienia serwera w Twojej sieci lokalnej; aplikacja nie łączy się z internetem.
 
 #### Uwaga dotycząca bezpieczeństwa
 Serwer używa zwykłego HTTP i nie ma hasła. Gdy działa, **każdy w tej samej sieci może uzyskać dostęp do plików telefonu**. Używaj go tylko w zaufanych sieciach (np. domowe WiFi lub własny hotspot) i zatrzymuj serwer, gdy nie jest potrzebny.
