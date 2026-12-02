@@ -20,7 +20,7 @@ WiFi File Sender turns your phone into a small file server on your local network
 - Home screen widget, status notification and hotspot support
 - Works entirely on your local network
 
-## Requirements
+#### Requirements
 - Android 7.0 (API 24) or newer
 - The phone and the computer on the same WiFi network (or the computer connected to the phone's hotspot)
 - A modern web browser on the computer
