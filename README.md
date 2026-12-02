@@ -35,10 +35,9 @@ WiFi File Sender turns your phone into a small file server on your local network
 4. To stop the server, tap **Stop server** (or use the widget). The default port 8080 can be changed in the app settings.
 
 #### Permissions
-- All files access: needed to browse and manage the files on the phone.
-- Notifications and foreground service: keep the server running in the background and show its status.
-- Memory card: on Android 10 and older, if the phone has a memory card, you will be asked to choose a folder to write (the entire card is possible).
-- Network access: used only to run the server on your local network; the app does not connect to the internet.
+- **All files access:** needed to browse and manage the files on the phone.
+- **Notifications and foreground service:** keep the server running in the background and show its status.
+- **Memory card:** on Android 10 and older, if the phone has a memory card you need to select the folder to write (the entire card is possible).
 
 #### Security notice
 The server uses plain HTTP and has no password. While it is running, **anyone on the same network can access the phone's files**. Use it only on networks you trust (for example your home WiFi or your own hotspot) and stop the server when you do not need it.
