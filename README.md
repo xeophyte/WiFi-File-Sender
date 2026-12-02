@@ -16,7 +16,7 @@ WiFi File Sender turns your phone into a small file server on your local network
 - Move, rename, delete and create folders, including moving between internal storage and the memory card, with duplicate handling (replace, rename, merge)
 - Browse ZIP archives like regular folders
 - History of transfers
-- Dark and light theme, English and Polish interface
+- Dark and light theme, English and Polish language
 - Home screen widget, status notification and hotspot support
 - Works entirely on your local network: no internet connection, no account, no data sent anywhere
 
