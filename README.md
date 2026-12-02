@@ -7,7 +7,7 @@ A simple Android app to quickly manage, preview and transfer files and folders o
 <img width="155" height="344" alt="Screenshot App" src="https://github.com/user-attachments/assets/6034f39c-5bf9-4365-9d06-092b28ca94fe" /> &nbsp; <img width="660" height="345" alt="Screenshot app Interface 1" src="https://github.com/user-attachments/assets/835eb3a1-ae4c-4e97-9825-3044d5285c0e" />
 
 ## What it is
-WiFi File Sender turns your phone into a small file server on your local network. You start it in the app, open the address shown on the screen in any web browser on your computer (or another device), and manage the phone's files right from the browser. No cables, no software on the computer, no cloud and no account.
+WiFi File Sender turns your phone into a small file server on your local network. You start it in the app, open the address shown on the screen in any web browser on your computer (or another device), and manage the phone's files right from the browser. No need for a cable, software on the computer, cloud and account.
 
 ## Features
 - Browse internal storage and the memory card, with list and grid views, sorting, search, file type filters and bookmarks
@@ -18,7 +18,7 @@ WiFi File Sender turns your phone into a small file server on your local network
 - History of transfers
 - Dark and light theme, English and Polish language
 - Home screen widget, status notification and hotspot support
-- Works entirely on your local network: no internet connection, no account, no data sent anywhere
+- Works entirely on your local network
 
 ## Requirements
 - Android 7.0 (API 24) or newer
@@ -35,14 +35,6 @@ WiFi File Sender turns your phone into a small file server on your local network
 2. Open the app and tap **Start server**.
 3. The app shows an address like `http://192.168.1.20:8080`. Enter it in the browser on the computer.
 4. To stop the server, tap **Stop server** (or use the widget). The default port 8080 can be changed in the app settings.
-
-#### Permissions
-- **All files access:** needed to browse and manage the files on the phone.
-- **Notifications and foreground service:** keep the server running in the background and show its status.
-- **Memory card:** on Android 10 and older, if the phone has a memory card you need to select the folder to write (the entire card is possible).
-
-#### Security notice
-The server uses plain HTTP and has no password. While it is running, **anyone on the same network can access the phone's files**. Use it only on networks you trust (for example your home WiFi or your own hotspot) and stop the server when you do not need it.
 
 #### Privacy
 The app collects no personal data and sends nothing over the internet. See [PRIVACY.md](PRIVACY.md).
