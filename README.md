@@ -26,7 +26,8 @@ WiFi File Sender turns your phone into a small file server on your local network
 - A modern web browser on the computer
 
 ## Installation
-1. Download the latest APK from the [Releases](../../releases/latest) page.
+1. Download the latest APK [WiFi-File-Sender.apk](https://github.com/xeophyte/WiFi-File-Sender/releases/latest/download/WiFi-File-Sender.apk), [see release notes
+](https://github.com/xeophyte/WiFi-File-Sender/releases/latest).
 2. Open it on the phone and allow installation from this source when asked. Android or Google Play Protect may show a warning because the app is not installed from Google Play.
 3. On first launch grant the requested permissions (see below).
 
