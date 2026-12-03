@@ -28,7 +28,7 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 ## Instalacja
 1. Pobierz najnowszy plik APK [WiFi-File-Sender.apk](https://github.com/xeophyte/WiFi-File-Sender/releases/latest/download/WiFi-File-Sender.apk), [zobacz opis wersji](https://github.com/xeophyte/WiFi-File-Sender/releases/latest).
 2. Otwórz go na telefonie i zezwól na instalację z tego źródła, gdy system o to zapyta. Android lub Google Play Protect mogą pokazać ostrzeżenie, bo aplikacja nie jest instalowana z Google Play.
-3. Przy pierwszym uruchomieniu nadaj wymagane uprawnienia (patrz niżej).
+3. Przy pierwszym uruchomieniu nadaj wymagane uprawnienia.
 
 ## Użycie
 1. Połącz telefon z WiFi (tą samą siecią co komputer) lub włącz jego hotspot.
