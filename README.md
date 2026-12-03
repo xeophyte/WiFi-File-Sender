@@ -1,6 +1,6 @@
 # <img width="32" height="32" alt="icon-32" src="https://github.com/user-attachments/assets/1ace2f7c-3cab-4bed-af7d-2d6339e086c6" /> WiFi File Sender
 
-**English** | [Polish](README.pl.md)
+[Polski](README.pl.md)
 
 A simple Android app to quickly manage, preview and transfer files and folders over WiFi using a web browser, with a convenient and functional interface.
 
