@@ -19,6 +19,7 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 - Ciemny i jasny motyw, język polski i angielski
 - Widget na ekranie głównym, powiadomienie ze statusem i obsługa hotspotu
 - Działa wyłącznie w sieci lokalnej
+- Całkowicie za darmo, bez reklam i sztucznych ograniczeń szybkości i funkcji
 
 #### Wymagania
 - Android 7.0 (API 24) lub nowszy
