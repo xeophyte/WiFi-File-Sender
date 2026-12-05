@@ -2,7 +2,7 @@
 
 [Polski](README.pl.md)
 
-A simple Android app to quickly manage, preview and transfer files and folders over WiFi using a web browser, with a convenient and functional interface.
+A simple Android app for quickly transferring (also managing and previewing) files and folders between a phone and a computer over WiFi using a web browser, with a convenient and functional interface.
 
 <img width="155" height="344" alt="Screenshot App" src="https://github.com/user-attachments/assets/7195e04f-90cc-4e5f-832f-b0c9f6b4dac9" /> &nbsp; <img width="660" height="345" alt="Screenshot app Interface 1" src="https://github.com/user-attachments/assets/835eb3a1-ae4c-4e97-9825-3044d5285c0e" />
 
