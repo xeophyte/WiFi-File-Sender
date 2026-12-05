@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-Prosta aplikacja na Androida do szybkiego zarządzania, podglądu i przesyłania plików i folderów przez WiFi z użyciem przeglądarki, z wygodnym i funkcjonalnym interfejsem.
+Prosta aplikacja na Androida do szybkiego przesyłania (oraz zarządzania i podglądu) plików i folderów między telefonem a komputerem przez WiFi z użyciem przeglądarki, z wygodnym i funkcjonalnym interfejsem.
 
 <img width="155" height="344" alt="Screenshot App pl" src="https://github.com/user-attachments/assets/653eeb6f-34be-4b36-b1ec-45f5034e49af" /> &nbsp; <img width="660" height="345" alt="Screenshot app Interface 1 pl" src="https://github.com/user-attachments/assets/59326895-d08e-41bd-bb40-826b659bdfd4" />
 
