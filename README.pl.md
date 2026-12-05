@@ -4,7 +4,7 @@
 
 Prosta aplikacja na Androida do szybkiego przesyłania (oraz zarządzania i podglądu) plików i folderów między telefonem a komputerem przez WiFi z użyciem przeglądarki, z wygodnym i funkcjonalnym interfejsem.
 
-<img width="155" height="344" alt="Screenshot App pl" src="https://github.com/user-attachments/assets/653eeb6f-34be-4b36-b1ec-45f5034e49af" /> &nbsp; <img width="660" height="345" alt="Screenshot app Interface 1 pl" src="https://github.com/user-attachments/assets/59326895-d08e-41bd-bb40-826b659bdfd4" />
+<img width="155" height="344" alt="Screenshot App pl" src="https://github.com/user-attachments/assets/c12ac566-da5e-436c-ae6c-edc49cfe28f1" /> &nbsp; <img width="660" height="345" alt="Screenshot app Interface 1 pl" src="https://github.com/user-attachments/assets/984438ab-a0ff-4de9-acd6-e041228fdad2" />
 
 ## Czym jest
 WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruchamiasz go w aplikacji, wpisujesz wyświetlony adres w dowolnej przeglądarce na komputerze (lub innym urządzeniu) i zarządzasz plikami z telefonu prosto z przeglądarki. Bez potrzeby kabla, programu na komputerze, chmury i konta.
