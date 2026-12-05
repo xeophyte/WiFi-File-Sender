@@ -19,6 +19,7 @@ WiFi File Sender turns your phone into a small file server on your local network
 - Dark and light theme, English and Polish language
 - Home screen widget, status notification and hotspot support
 - Works entirely on your local network
+- Completely free, with no ads or artificial limits on speed or features
 
 #### Requirements
 - Android 7.0 (API 24) or newer
