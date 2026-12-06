@@ -2,7 +2,7 @@
 
 [English](PRIVACY.md) | **Polski**
 
-Ostatnia aktualizacja: 2 grudnia 2026
+Ostatnia aktualizacja: 6 grudnia 2026
 
 Niniejsza polityka dotyczy aplikacji na Androida **WiFi File Sender** (identyfikator aplikacji `xeo.app.wififilesender`).
 
@@ -16,10 +16,11 @@ Gdy serwer działa, aplikacja nasłuchuje na porcie telefonu (domyślnie 8080) w
 Aplikacja zapisuje poniższe dane wyłącznie we własnej prywatnej pamięci na telefonie (niedostępnej dla innych aplikacji i usuwanej po odinstalowaniu aplikacji): ustawienia aplikacji i interfejsu (język, motyw, widok i sortowanie dla folderów, wybrany port itp.), zakładki, historię ostatnich transferów i operacji (nazwy i lokalizacje plików i folderów). Dane te nie są nigdzie wysyłane. Automatyczna kopia zapasowa danych aplikacji (np. na konto Google) jest wyłączona.
 
 ## Uprawnienia
+Aplikacja używa minimalnej liczby potrzebnych uprawnień:
 - **Dostęp do wszystkich plików:** do przeglądania i zarządzania plikami na telefonie i karcie pamięci na Twoje polecenie.
 - **Powiadomienia i usługa pierwszoplanowa:** do utrzymywania serwera w tle i pokazywania jego statusu.
-- **Karta pamięci:** na Androidzie 10 i starszym jeśli telefon ma kartę pamięci, do wyboru folderu do zapisu (możliwa cała karta).
-- **Dostęp do sieci:** wyłącznie do uruchomienia serwera w sieci lokalnej; aplikacja nie używa go do łączenia się z internetem.
+- **Karta pamięci:** na Androidzie 10 i starszym jeśli telefon ma kartę pamięci, do wyboru folderu zapisu (możliwa cała karta).
+- **Dostęp do sieci (przyznawane automatycznie):** wyłącznie do uruchomienia serwera w sieci lokalnej.
 
 ## Uwaga dotycząca bezpieczeństwa
 Serwer używa zwykłego HTTP i nie ma hasła. Gdy działa, każdy, kto ma dostęp do telefonu w tej samej sieci, może uzyskać dostęp do jego plików. Używaj aplikacji tylko w zaufanych sieciach (np. domowe WiFi lub własny hotspot) i zatrzymuj serwer, gdy nie jest potrzebny.
