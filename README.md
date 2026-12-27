@@ -30,14 +30,14 @@ WiFi File Sender turns your phone into a small file server on your local network
 ## Installation
 1. Download the latest APK [WiFi-File-Sender.apk](https://github.com/xeophyte/WiFi-File-Sender/releases/latest/download/WiFi-File-Sender.apk), [see release notes
 ](https://github.com/xeophyte/WiFi-File-Sender/releases/latest).
-2. Open it on the phone and allow installation from this source when asked. Android or Google Play Protect may show a warning because the app is not installed from Google Play.
+2. Open it on the phone and allow installation from this source when asked. Android or Google Play Protect may show a warning because it is not installed from Google Play.
 3. On first launch grant the requested permissions.
 
 ## Usage
 1. Connect the phone to WiFi (the same network as the computer) or turn on its hotspot.
 2. Open the app and tap **Start server**.
 3. The app shows an address like `http://192.168.1.20:8080`. Enter it in the browser on the computer.
-4. To stop the server, tap **Stop server** (or use the widget). The default port 8080 can be changed in the app settings.
+4. To stop the server, tap **Stop server**.
 
 #### Privacy and security
 The app collects no personal data and sends nothing over the internet. See [PRIVACY.md](PRIVACY.md).
