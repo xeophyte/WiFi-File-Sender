@@ -11,9 +11,9 @@ WiFi File Sender turns your phone into a small file server on your local network
 
 ## Features
 - Browse internal storage and the memory card, with list and grid views, sorting, search, file type filters and bookmarks
+- Upload files and whole folders (also with drag & drop), download files and folders, with progress and cancel
 - Preview images, video, audio and text files, with a full-screen viewer and thumbnails
-- Upload files and whole folders (drag & drop), download files and folders (folders are packed into a ZIP on the fly), with progress and cancel
-- Move, rename, delete and create folders, including moving between internal storage and the memory card, with duplicate handling (replace, rename, merge)
+- Move, rename, delete and files and also create folders, move between internal storage and the memory card, duplicate handling
 - Browse ZIP archives like regular folders
 - History of transfers
 - Dark and light theme, English and Polish language
@@ -25,6 +25,7 @@ WiFi File Sender turns your phone into a small file server on your local network
 - Android 7.0 (API 24) or newer
 - The phone and the computer on the same WiFi network (or the computer connected to the phone's hotspot)
 - A modern web browser on the computer
+- Enough RAM to download large files
 
 ## Installation
 1. Download the latest APK [WiFi-File-Sender.apk](https://github.com/xeophyte/WiFi-File-Sender/releases/latest/download/WiFi-File-Sender.apk), [see release notes
