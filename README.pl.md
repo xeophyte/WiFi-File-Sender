@@ -11,9 +11,9 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 
 ## Funkcje
 - Przeglądanie pamięci wewnętrznej i karty pamięci, widoki listy i siatki, sortowanie, wyszukiwanie, filtry typów plików i zakładki
+- Wysyłanie plików i całych folderów (także przez przeciągnięcie), pobieranie plików i folderów, z postępem i możliwością anulowania
 - Podgląd obrazów, wideo, audio i plików tekstowych, z podglądem pełnoekranowym i miniaturami
-- Wysyłanie plików i całych folderów (przeciągnij i upuść), pobieranie plików i folderów (foldery są pakowane do ZIP w locie), z postępem i możliwością anulowania
-- Przenoszenie, zmiana nazwy, usuwanie i tworzenie folderów, także między pamięcią wewnętrzną a kartą pamięci, z obsługą duplikatów (zastąp, zmień nazwę, scal)
+- Przenoszenie, zmiana nazwy, usuwanie plików i tworzenie folderów, przenoszenie między pamięcią wewnętrzną a kartą pamięci, obsługa duplikatów
 - Przeglądanie archiwów ZIP jak zwykłych folderów
 - Historia transferów
 - Ciemny i jasny motyw, język polski i angielski
@@ -23,19 +23,20 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 
 #### Wymagania
 - Android 7.0 (API 24) lub nowszy
-- Telefon i komputer w tej samej sieci WiFi (albo komputer połączony z hotspotem telefonu)
+- Telefon i komputer w tej samej sieci WiFi (lub komputer połączony z hotspotem telefonu)
 - Nowoczesna przeglądarka na komputerze
+- Wystarczajaca ilość pamięci RAM, aby pobierać duże pliki
 
 ## Instalacja
 1. Pobierz najnowszy plik APK [WiFi-File-Sender.apk](https://github.com/xeophyte/WiFi-File-Sender/releases/latest/download/WiFi-File-Sender.apk), [zobacz opis wersji](https://github.com/xeophyte/WiFi-File-Sender/releases/latest).
-2. Otwórz go na telefonie i zezwól na instalację z tego źródła, gdy system o to zapyta. Android lub Google Play Protect mogą pokazać ostrzeżenie, bo aplikacja nie jest instalowana z Google Play.
+2. Otwórz go na telefonie i zezwól na instalację z tego źródła, gdy system o to zapyta. Android lub Google Play Protect mogą pokazać ostrzeżenie gdyż nie jest instalowana z Google Play.
 3. Przy pierwszym uruchomieniu nadaj wymagane uprawnienia.
 
 ## Użycie
 1. Połącz telefon z WiFi (tą samą siecią co komputer) lub włącz jego hotspot.
 2. Otwórz aplikację i naciśnij **Włącz serwer**.
 3. Aplikacja pokaże adres w rodzaju `http://192.168.1.20:8080`. Wpisz go w przeglądarce na komputerze.
-4. Aby zatrzymać serwer, naciśnij **Wyłącz serwer** (lub użyj widgetu). Domyślny port 8080 można zmienić w ustawieniach aplikacji.
+4. Aby zatrzymać serwer, naciśnij **Wyłącz serwer**.
 
 #### Prywatność i bezpieczeństwo
 Aplikacja nie zbiera danych osobowych i niczego nie wysyła przez internet. Zobacz [PRIVACY.pl.md](PRIVACY.pl.md).
