@@ -11,7 +11,7 @@ WiFi File Sender zamienia telefon w mały serwer plików w sieci lokalnej. Uruch
 
 ## Funkcje
 - Przeglądanie pamięci wewnętrznej i karty pamięci, widoki listy i siatki, sortowanie, wyszukiwanie, filtry typów plików i zakładki
-- Wysyłanie plików i całych folderów (także przez przeciągnięcie), pobieranie plików i folderów, z postępem i możliwością anulowania
+- Pobieranie i wysyłanie plików i całych folderów (także przez przeciągnięcie), z postępem i możliwością anulowania
 - Podgląd obrazów, wideo, audio i plików tekstowych, z podglądem pełnoekranowym i miniaturami
 - Przenoszenie, zmiana nazwy, usuwanie plików i tworzenie folderów, przenoszenie między pamięcią wewnętrzną a kartą pamięci, obsługa duplikatów
 - Przeglądanie archiwów ZIP jak zwykłych folderów
