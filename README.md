@@ -11,7 +11,7 @@ WiFi File Sender turns your phone into a small file server on your local network
 
 ## Features
 - Browse internal storage and the memory card, with list and grid views, sorting, search, file type filters and bookmarks
-- Upload files and whole folders (also with drag & drop), download files and folders, with progress and cancel
+- Download and upload files and whole folders (also with drag & drop), with progress and cancel
 - Preview images, video, audio and text files, with a full-screen viewer and thumbnails
 - Move, rename, delete files and create folders, move between internal storage and the memory card, duplicate handling
 - Browse ZIP archives like regular folders
